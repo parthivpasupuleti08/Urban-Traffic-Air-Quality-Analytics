@@ -1,0 +1,18 @@
+﻿station_id,station_code,station_name,active_from,active_to,longitude,latitude,setting,station_type
+121,DEBE010,Berlin Wedding,1984-11-01,,13.3493,52.543,städtisches Gebiet,Hintergrund
+129,DEBE018,Berlin Schöneberg,1986-11-01,2024-12-31,13.3488,52.4858,städtisches Gebiet,Hintergrund
+138,DEBE027,Berlin Marienfelde,1989-04-01,,13.3681,52.3984,ländlich stadtnah,Hintergrund
+143,DEBE032,Berlin Grunewald (3.5 m),1986-10-01,,13.2251,52.4732,ländlich stadtnah,Hintergrund
+145,DEBE034,Berlin Neukölln,1986-03-01,,13.4308,52.4895,städtisches Gebiet,Hintergrund
+158,DEBE051,Berlin Buch,2017-07-24,,13.4831,52.6442,vorstädtisches Gebiet,Hintergrund
+163,DEBE056,Berlin Friedrichshagen,1994-02-01,,13.6471,52.4477,ländlich stadtnah,Hintergrund
+168,DEBE061,Berlin Schildhornstraße,1994-11-01,,13.3183,52.4636,städtisches Gebiet,Verkehr
+169,DEBE062,Berlin Frohnau (3.5 m),1996-02-01,,13.2961,52.6533,ländlich stadtnah,Hintergrund
+172,DEBE065,Berlin Frankfurter Allee,1993-09-01,,13.4699,52.5141,städtisches Gebiet,Verkehr
+173,DEBE066,Berlin Karlshorst,1999-07-01,,13.5295,52.4853,städtisches Gebiet,Hintergrund
+174,DEBE067,Berlin Hardenbergplatz,2004-01-01,2024-12-31,13.333,52.5066,städtisches Gebiet,Verkehr
+175,DEBE068,Berlin Mitte,2003-01-01,,13.4188,52.5136,städtisches Gebiet,Hintergrund
+176,DEBE069,Berlin Mariendorfer Damm 148,2009-01-01,,13.3877,52.4381,städtisches Gebiet,Verkehr
+9480,DEBE125,Berlin Leipziger Straße (MC),2020-03-26,,13.3824,52.5098,städtisches Gebiet,Verkehr
+9556,DEBE126,Berlin Karl-Marx-Straße II,2021-06-08,,13.4297,52.4838,städtisches Gebiet,Verkehr
+10347,DEBE127,Berlin Silbersteinstraße 5,2023-01-01,,13.4412,52.4675,städtisches Gebiet,Verkehr
