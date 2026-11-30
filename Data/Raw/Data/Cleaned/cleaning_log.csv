@@ -1,0 +1,28 @@
+dataset,step,rows_affected,note
+traffic,rows loaded,114853,
+traffic,exact duplicates removed,0,
+traffic,duplicate point+hour removed,0,
+traffic,v_kfz_mq_hr = -1 -> missing,654,
+traffic,v_pkw_mq_hr = -1 -> missing,719,
+traffic,v_lkw_mq_hr = -1 -> missing,7976,
+traffic,cars + trucks != total (> 5 vehicles) removed,0,
+traffic,broken detectors (median count = 0) excluded,2,"['TE346', 'TE391']"
+traffic,spikes > Q3 + 5*IQR removed,4,
+traffic,non-existent DST hours dropped,0,
+traffic,points with < 50% of hours excluded,23,
+traffic,rows kept,110347,from 166 measuring points
+air_quality,rows loaded,36456,
+air_quality,missing values (blank),56,
+air_quality,negative values -> missing,0,
+air_quality,duplicates removed,0,
+air_quality,"stuck sensor (8+ identical, > 10 ug/m3) -> missing",17,
+air_quality,isolated 1-hour spikes -> missing,4,
+weather,rows loaded,792,
+weather,TT_TU_air_temp_C: -999 -> missing,0,
+weather,RF_TU_rel_humidity_pct: -999 -> missing,0,
+weather,F_wind_speed_ms: -999 -> missing,0,
+weather,D_wind_dir_deg: -999 -> missing,0,
+weather,R1_precip_mm: -999 -> missing,0,
+integration,detectors within 500 m of an air station,6,(5 stations)
+integration,station-hours with a matched detector missing -> traffic missing,30,
+integration,integrated table rows,12648,(17 stations x hours)
