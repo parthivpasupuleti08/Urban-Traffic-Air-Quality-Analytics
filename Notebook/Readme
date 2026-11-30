@@ -1,0 +1,14 @@
+# Exploratory Data Analysis – Berlin Urban Traffic & Air Quality
+
+This notebook performs Exploratory Data Analysis (EDA) on the integrated Berlin traffic, air-quality and weather dataset for March 2024.
+
+1. Histogram
+2. Dot Plot
+3. Jitter Plot
+4. Kernel Density Estimate
+5. Scatter plot
+6. Box-and-whisker plot
+7. Line plot
+
+
+The analysis uses Python, Pandas, NumPy and Matplotlib to explore NO2 concentrations, traffic patterns and relationships between environmental variables.
