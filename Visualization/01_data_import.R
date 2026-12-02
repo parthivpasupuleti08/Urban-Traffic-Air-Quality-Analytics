@@ -41,5 +41,9 @@ qplot(hour, avg_traffic, data=hourly_traffic, geom="line")
 qplot(NO2, data=df, geom="density")
 
 #7 Dot Plot: PM2.5
-qplot(PM25, data=df, geom="dotplot", binwidth=2)
+daily_pm25 <- df %>%
+  group_by(date = substr(datetime_local, 1, 10)) %>%
+  summarise(PM25 = mean(PM25, na.rm = TRUE))
+
+qplot(PM25, data = daily_pm25, geom = "dotplot", binwidth = 2, fill = I("grey"))
 
