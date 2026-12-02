@@ -1,0 +1,7 @@
+﻿station_code,station_name,station_type,mq_name,street,direction,distance_m
+DEBE061,Berlin Schildhornstraße,traffic,TE395,Schildhornstraße,West,31.0
+DEBE061,Berlin Schildhornstraße,traffic,TE386,Schildhornstraße,Ost,61.0
+DEBE065,Berlin Frankfurter Allee,traffic,TE393,Frankfurter Allee,Ost,75.0
+DEBE069,Berlin Mariendorfer Damm 148,traffic,TE014,Mariendorfer Damm,Nord,80.0
+DEBE125,Berlin Leipziger Straße (MC),traffic,TE353,Leipziger Straße,Ost,405.0
+DEBE127,Berlin Silbersteinstraße 5,traffic,TE384,Silbersteinstraße,West,88.0
